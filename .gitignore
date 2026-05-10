@@ -1,0 +1,23 @@
+# Google 登入 Session（含個人帳號資訊，請勿上傳）
+google_session.json
+
+# 測試時產生的截圖
+test_shot_*.png
+booking_*.png
+
+# Python 編譯快取
+__pycache__/
+*.py[cod]
+*.pyo
+
+# pytest 快取
+.pytest_cache/
+
+# 環境設定
+.env
+venv/
+.venv/
+
+# 系統檔案
+.DS_Store
+Thumbs.db
